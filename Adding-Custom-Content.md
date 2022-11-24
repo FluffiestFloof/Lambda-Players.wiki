@@ -1,5 +1,7 @@
 $\color{orange}\textsf{\Huge\&#9888;\kern{0.2cm}\LARGE Important}$ <br><br>
-You must go into Utilities and click `Update Lambda Data` after any changes related to adding new things to the Lambda Players (names, profiles, props, etc)  for it to take effect.
+You must go into Utilities and click `Update Lambda Data` after any changes related to adding new things to the Lambda Players (names, profiles, props, sprays, etc)  for it to take effect.
+
+
 
 ***
 
@@ -13,6 +15,8 @@ Custom Profile Pictures can be added by putting .png and .jpg images in either o
 > You can create sub folders in custom_profilepictures containing images to be able to organize your image files.
 
 
+
+***
 
 ## Names
 Custom names can be added in the in game Name Panel found in the Spawnmenu at Lambda Players>Panels. The panel allows you to export your names to share with others. The panel is also capable of importing nameexport.json files full of names or txt files full of names formatted like
@@ -55,6 +59,7 @@ For example, if your idle voices lines are located in
 See Voice Profiles to see a explanation of each voice line type.
 
 
+***
 
 ## Voice Profiles
 Similar to Voice Packs for Zeta Players, Voice Profiles is a pack of voice lines that a individual Lambda can use. Think of it as a way of making specific voices instead of a massive mix of random voicelines. Unlike Custom Voice Lines, Voice Profiles will not be added to the list of Voice Lines. 
@@ -84,6 +89,8 @@ laugh | Voice lines that are used when a Lambda Player laughs at someone
 <br>![image](https://user-images.githubusercontent.com/109770359/201493494-82f78fee-f0c7-41df-a7a7-91b2642fbf3e.png)
 
 
+
+***
 
 ## Lambda Profiles
 Specific Lambda Players can be made through the Profile Panel. For example, you create a Profile that will use the name Breen and have that Profile use the Breen model, have a certain personality, a certain voice, ect.
@@ -179,6 +186,8 @@ For the last button, `Request Server Profiles` will send a request to the Server
 
 
 
+***
+
 ## Sprays
 Sprays make a return from Zeta Players with minor changes to how they are loaded.
 <br>.VTFs, .PNGs, and .JPGs are put in this folder: 
@@ -190,7 +199,8 @@ Remember you have to create the folders as they are not automatically created fo
 > You can add sub-folders in the `sprays` folder for better organization of your sprays.
 
 
+
 ***
 
 $\color{orange}\textsf{\Huge\&#9888;\kern{0.2cm}\LARGE Important}$ <br><br>
-You must go into Utilities and click `Update Lambda Data` after any changes related to adding new things to the Lambda Players (names, profiles, props, etc)  for it to take effect.
+You must go into Utilities and click `Update Lambda Data` after any changes related to adding new things to the Lambda Players (names, profiles, props, sprays, etc)  for it to take effect.
