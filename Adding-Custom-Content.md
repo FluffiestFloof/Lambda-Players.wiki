@@ -33,7 +33,7 @@ Files you want to import should go in:
 
 ![alt text](https://cdn.discordapp.com/attachments/696733081763315803/1041036572562296954/image.png)
 
-> $\color{darkorange}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ <br>
+> $\color{orange}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ <br>
 > Remember to Update Lambda Data or newly added names wont be registered.
 
 ## Custom Voice lines
@@ -175,7 +175,7 @@ For the last button, `Request Server Profiles` will send a request to the Server
 
 ![image](https://user-images.githubusercontent.com/109770359/202869845-f0691422-129c-4a86-b15d-c05bf6ea043a.png)
 
-> $\color{darkorange}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ <br>
+> $\color{orange}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ <br>
 > Remember to Update Lambda Data or newly added profiles wont be registered.
 
 ![image](https://user-images.githubusercontent.com/109770359/202869883-cb336e9e-64e5-4c0b-8fbb-238adb896af0.png)
