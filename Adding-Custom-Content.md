@@ -2,17 +2,12 @@ $$\color{red} \fcolorbox{white} {red} {- - - - - - -} $$
 
 $$\color{red} {\Large\&#x26A0} $$
 
-$$\textcolor{red}{\text{Remember to Update Lambda Data after any changes!}}$$
+$$\textcolor{orange}{\text{Remember to Update Lambda Data after any changes!}}$$
 
 $$\color{red} {\Large\&#x26A0} $$
 
 $$\color{red} \fcolorbox{white} {red} {- - - - - - -} $$
 
-
-
-$\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$
-
-$\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$
 
 ## Profile Pictures
 Custom Profile Pictures can be added by putting .png and .jpg images in either of these folders;<br>
@@ -34,25 +29,32 @@ Breen
 ```
 
 Files you want to import should go in:<br>
-`C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\data\lambdaplayers\nameimport`
+`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\data\lambdaplayers\nameimport`
 
-Image on how the pane
+Preview of the name panel.<br>
 ![alt text](https://cdn.discordapp.com/attachments/696733081763315803/1041036572562296954/image.png)
 
-
-> $\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ <br>
-> Remember to Update Lambda Data after any changes!
+> $\color{darkorange}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ <br>
+> Remember to Update Lambda Data or newly added names wont be registered.
 
 ## Custom Voice lines
+Custom Voice lines can be used by creating folders containing specific voices in either of these folders;<br> `DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\sound`
+<br>or<br>
+`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\sound`
 
-Custom Voice lines can be used by simply defining a directory relative to `GarrysMod/sourceengine/sound` folder in Directories in Voice Options as shown below.
+You can then define which directory to use relative to the "sound" folder.
 
-For example, if I wanted to use voicelines from `C:/Program Files (x86)/Steam/steamapps/common/GarrysMod/sourceengine/sound/somefolder/vo/(Imagine sounds files here)` as idle lines, I would input `somefolder/vo` in Idle Directory. Any folders after the directory you inputted will be included so try it out for organization of your sound files.
+For example, if your idle voices lines are located in<br> `DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\sound\somefolder\vo\(sounds files here)`<br>
+You would input `somefolder/vo` in the Idle Directory path. 
 
+
+Exemple of taunt directory being in `lambdaplayers/vo/taunt`<br>
 ![alt text](https://cdn.discordapp.com/attachments/696733081763315803/1040465456131231754/image.png)
 
 > $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
-> See Voice Profiles to see a explanation of each voice line type
+> Any folders inside the directory will also be included so take advantage of this for better organization of your sound files.
+
+See Voice Profiles to see a explanation of each voice line type
 
 ## Voice Profiles
 Similar to Voice Packs for Zeta Players, Voice Profiles is a pack of voice lines that a individual Lambda can use. Think of it as a way of making specific voices instead of a massive mix of random voicelines. Unlike Custom Voice Lines, Voice Profiles will not be added to the list of Voice Lines. 
