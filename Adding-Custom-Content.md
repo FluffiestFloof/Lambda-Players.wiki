@@ -9,11 +9,12 @@ $$\color{red} {\Large\&#x26A0} $$
 $$\color{red} \fcolorbox{white} {red} {- - - - - - -} $$
 
 
+
 ## Profile Pictures
-Custom Profile Pictures can be added by putting .png and .jpg images in either of these folders;<br>
-`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials\lambdaplayers\custom_profilepictures`
-<br>or<br>
-`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\custom_profilepictures`
+Custom Profile Pictures can be added by putting .png and .jpg images in either of these folders;
+<br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials\lambdaplayers\custom_profilepictures`
+<br>or
+<br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\custom_profilepictures`
 
 > $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
 > You can create sub folders in custom_profilepictures containing images to be able to organize your image files.
@@ -28,78 +29,84 @@ Sora
 Breen
 ```
 
-Files you want to import should go in:<br>
-`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\data\lambdaplayers\nameimport`
+Files you want to import should go in:
+<br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\data\lambdaplayers\nameimport`
 
-Preview of the name panel.<br>
-![alt text](https://cdn.discordapp.com/attachments/696733081763315803/1041036572562296954/image.png)
+Preview of the name panel.
+<br>![alt text](https://cdn.discordapp.com/attachments/696733081763315803/1041036572562296954/image.png)
 
 > $\color{darkorange}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ <br>
 > Remember to Update Lambda Data or newly added names wont be registered.
 
 ## Custom Voice lines
-Custom Voice lines can be used by creating folders containing specific voices in either of these folders;<br> `DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\sound`
-<br>or<br>
-`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\sound`
+Custom Voice lines can be used by creating folders containing specific voices in either of these folders;
+<br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\sound`
+<br>or
+<br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\sound`
 
 You can then define which directory to use relative to the "sound" folder.
 
-For example, if your idle voices lines are located in<br> `DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\sound\somefolder\vo\(sounds files here)`<br>
-You would input `somefolder/vo` in the Idle Directory path. 
+For example, if your idle voices lines are located in
+<br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\sound\somefolder\vo\(sounds files here)`
+<br>You would input `somefolder/vo` in the Idle Directory path. 
 
 
-Exemple of taunt directory being in `lambdaplayers/vo/taunt`<br>
-![alt text](https://cdn.discordapp.com/attachments/696733081763315803/1040465456131231754/image.png)
+Exemple of taunt directory being in `DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\sound\lambdaplayers\vo\taunt`
+<br>![alt text](https://cdn.discordapp.com/attachments/696733081763315803/1040465456131231754/image.png)
 
 > $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
 > Any folders inside the directory will also be included so take advantage of this for better organization of your sound files.
 
-See Voice Profiles to see a explanation of each voice line type
+See Voice Profiles to see a explanation of each voice line type.
+
+
 
 ## Voice Profiles
 Similar to Voice Packs for Zeta Players, Voice Profiles is a pack of voice lines that a individual Lambda can use. Think of it as a way of making specific voices instead of a massive mix of random voicelines. Unlike Custom Voice Lines, Voice Profiles will not be added to the list of Voice Lines. 
 
-Voice Profiles can be added by creating folders here `C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\sound\lambdaplayers\voiceprofiles\( Names of the Voice Profiles )`
+Voice Profiles can be added by creating folders in either of the following folders;
+<br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\sound\lambdaplayers\voiceprofiles\( Names of the Voice Profiles )`
+<br>or
+<br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\sound\lambdaplayers\voiceprofiles\( Names of the Voice Profiles )`
 
 Inside your Custom Voice Profile, you can add the following folders relating to a Voice Type
+```
+idle | Voice lines that are used randomly
+death | Voice lines that are used when the Lambda Player is killed
+kill | Voice lines that are used when the Lambda Player kills someone
+taunt | Voice lines that are used when a Lambda Player is about to attack someone
+laugh | Voice lines that are used when a Lambda Player laughs at someone
+```
 
-- idle | Voice lines that are used randomly
-- death | Voice lines that are used when the Lambda Player is killed
-- kill | Voice lines that are used when the Lambda Player kills someone
-- taunt | Voice lines that are used when a Lambda Player is about to attack someone
-- laugh | Voice lines that are used when a Lambda Player laughs at someone
+Example of a Voice Profile
 
-Example of a Voice Profile:
 ![image](https://user-images.githubusercontent.com/109770359/201493628-63bc45f0-492a-442c-b9f1-8217d45885c4.png)
 
 
-To use Voice Profiles in-game, either turn up the VP Use Chance or manually select a Voice Profile. 
+To use Voice Profiles in-game, either turn up the Voice Profile Use Chance or manually select a Voice Profile.
 
 ![image](https://user-images.githubusercontent.com/109770359/201493491-ee075918-1639-4308-a742-ca11a90011b8.png)
-![image](https://user-images.githubusercontent.com/109770359/201493494-82f78fee-f0c7-41df-a7a7-91b2642fbf3e.png)
+<br>![image](https://user-images.githubusercontent.com/109770359/201493494-82f78fee-f0c7-41df-a7a7-91b2642fbf3e.png)
 
-Addons that add Voice Profiles follow the same general process but will have this file path: `ADDONNAME/sound/lambdaplayers/voiceprofiles/( Voice Profiles )`
 
 
 ## Lambda Profiles
-
 Specific Lambda Players can be made through the Profile Panel. For example, you create a Profile that will use the name Breen and have that Profile use the Breen model, have a certain personality, a certain voice, ect.
 
 To start making a profile, go to Panels and press `Open Profile Panel`
+<br>![image](https://user-images.githubusercontent.com/109770359/202868464-4a377da5-4bb5-47bb-86af-7619112439a3.png)
 
-![image](https://user-images.githubusercontent.com/109770359/202868464-4a377da5-4bb5-47bb-86af-7619112439a3.png)
-
-You should see something like this 
+You should see something like this
 
 ![image](https://user-images.githubusercontent.com/109770359/202868604-e7baa9eb-cd86-416c-be1b-3919396a430e.png)
 
 
-Let's start with navigating the panel before doing any profile creations. First, Put your cursor to the bottom right corner of the panel and resize if you want. Second, the panel will have arrows on each bottom corner which will scroll left or right.
-
-![image](https://user-images.githubusercontent.com/109770359/202868705-c356e4c7-75ba-49c7-a8c7-cb96dee6c1f8.png)
+Let's start with navigating the panel before doing any profile creations.
+<br>First, Put your cursor to the bottom right corner of the panel and resize if you want.
+<br>Second, the panel will have arrows on each bottom corner which will scroll left or right.
+<br>![image](https://user-images.githubusercontent.com/109770359/202868705-c356e4c7-75ba-49c7-a8c7-cb96dee6c1f8.png)
 
 Third, each pillar of settings will have a scroll bar as well that will scroll vertically. That's pretty much it for navigating this panel. Let's begin to create a Profile. For this guide I will make a Profile named Eve.
-
 
 ![image](https://user-images.githubusercontent.com/109770359/202868793-48971a92-51c3-4220-8af2-378d8877b12e.png)
 
