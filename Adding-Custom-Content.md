@@ -1,29 +1,47 @@
+$$\color{red} \fcolorbox{white} {red} {- - - - - - -} $$
+
+$$\color{red} {\Large\&#x26A0} $$
+
 $$\textcolor{red}{\text{Remember to Update Lambda Data after any changes!}}$$
 
-## Profile Pictures
-Custom Profile Pictures can be added by putting .png and .jpg images in this folder
->DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials\lambdaplayers\custom_profilepictures
-or
->`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\custom_profilepictures`
-Note that you can create sub folders in custom_profilepictures containing images to be able to organize your image files.
+$$\color{red} {\Large\&#x26A0} $$
 
-Addons that add profile pictures should have this file path: `ADDONNAME/materials/lambdaplayers/custom_profilepictures/( Any .png/.jpg image files)`
+$$\color{red} \fcolorbox{white} {red} {- - - - - - -} $$
+
+
+
+$\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$
+
+$\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$
+
+## Profile Pictures
+Custom Profile Pictures can be added by putting .png and .jpg images in either of these folders;<br>
+`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials\lambdaplayers\custom_profilepictures`
+<br>or<br>
+`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\custom_profilepictures`
+
+> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> You can create sub folders in custom_profilepictures containing images to be able to organize your image files.
+
+
 
 ## Names
-
 Custom names can be added in the in game Name Panel found in the Spawnmenu at Lambda Players>Panels. The panel allows you to export your names to share with others. The panel is also capable of importing nameexport.json files full of names or txt files full of names formatted like
-- Garry
-- Sora
-- Breen
+```
+Garry
+Sora
+Breen
+```
 
-Files you want to import should go in, `C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\data\lambdaplayers\nameimport`
+Files you want to import should go in:<br>
+`C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\data\lambdaplayers\nameimport`
 
-
+Image on how the pane
 ![alt text](https://cdn.discordapp.com/attachments/696733081763315803/1041036572562296954/image.png)
 
-Addons that add custom names should have this file path: `ADDONNAME/materials/lambdaplayers/data/customnames/( Any exported nameexport.json or .txt files here)`
 
-### Remember to Update Lambda Data after any changes!
+> $\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ <br>
+> Remember to Update Lambda Data after any changes!
 
 ## Custom Voice lines
 
@@ -33,9 +51,8 @@ For example, if I wanted to use voicelines from `C:/Program Files (x86)/Steam/st
 
 ![alt text](https://cdn.discordapp.com/attachments/696733081763315803/1040465456131231754/image.png)
 
-Addons that add voice lines should have this file path: `ADDONNAME/sound/lambdaplayers/vo/custom/(possible folders are, death, taunt, idle, kill, laugh)/( Any sound files here. Preferably MP3 for storage reasons)`
-
-See Voice Profiles to see a explanation of each voice line type
+> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> See Voice Profiles to see a explanation of each voice line type
 
 ## Voice Profiles
 Similar to Voice Packs for Zeta Players, Voice Profiles is a pack of voice lines that a individual Lambda can use. Think of it as a way of making specific voices instead of a massive mix of random voicelines. Unlike Custom Voice Lines, Voice Profiles will not be added to the list of Voice Lines. 
