@@ -1,5 +1,5 @@
-$\color{orange}\textsf{\huge\&#9888;\kern{0.2cm}\Large Important}$ <br><br>
-$\color{orange}\textsf{\Large You must Update Lambda Data after any changes for it to take effect!}$
+$\color{orange}\textsf{\Huge\&#9888;\kern{0.2cm}\LARGE Important}$ <br><br>
+You must go into Utilities and click `Update Lambda Data` after any changes related to adding new things to the Lambda Players (names, profiles, props, etc)  for it to take effect.
 
 ***
 
@@ -97,8 +97,8 @@ Specific Lambda Players can be made through the Profile Panel. For example, you 
 ![image](https://user-images.githubusercontent.com/109770359/202868604-e7baa9eb-cd86-416c-be1b-3919396a430e.png)
 
 
-Let's start with navigating the panel before doing any profile creations.
-<br>**First**, Put your cursor to the bottom right corner of the panel and resize if you want.
+Let's start with navigating the panel before doing any profile creations.<br>
+<br>**First**, Put your cursor to the bottom right corner of the panel and resize if you want.<br>
 <br>**Second**, the panel will have arrows on each bottom corner which will scroll left or right.
 <br>![image](https://user-images.githubusercontent.com/109770359/202868705-c356e4c7-75ba-49c7-a8c7-cb96dee6c1f8.png)
 
@@ -168,8 +168,8 @@ For the last button, `Request Server Profiles` will send a request to the Server
 
 ![image](https://user-images.githubusercontent.com/109770359/202869845-f0691422-129c-4a86-b15d-c05bf6ea043a.png)
 
-> $\color{red}\textsf{\LARGE\&#x26A0;\kern{0.2cm}\normalsize Warning}$ <br>
-> $\color{red}\textsf{\Large You must Update Lambda Data for any changes to take effect!}$ <br>
+> $\color{darkorange}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Warning}$ <br>
+> Remember to Update Lambda Data or newly added profiles wont be registered.
 
 ![image](https://user-images.githubusercontent.com/109770359/202869883-cb336e9e-64e5-4c0b-8fbb-238adb896af0.png)
 
@@ -178,10 +178,19 @@ For the last button, `Request Server Profiles` will send a request to the Server
 ![image](https://user-images.githubusercontent.com/109770359/202869913-39279f39-fd5a-4e38-a1b5-b172ae1b88b5.png)
 
 
+
 ## Sprays
+Sprays make a return from Zeta Players with minor changes to how they are loaded.
+<br>.VTFs, .PNGs, and .JPGs are put in this folder: 
+<br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\sprays`.
 
-Sprays make a return from Zeta Players with minor changes to how they are loaded. .VTFs, .PNGs, and .JPGs are put in this folder: `C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\sprays`. Remember you have to create the folders as they are not automatically created for you. Note you can add sub folders in the `sprays` folder if you want to organize your sprays
+Remember you have to create the folders as they are not automatically created for you. 
 
-Addons that add sprays should have this file path: `ADDONNAME/materials/lambdaplayers/sprays/(Any .VTF, .PNG, .JPG image files here)`
+> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
+> You can add sub-folders in the `sprays` folder for better organization of your sprays.
 
-### Remember to Update Lambda Data after any changes!
+
+***
+
+$\color{orange}\textsf{\Huge\&#9888;\kern{0.2cm}\LARGE Important}$ <br><br>
+You must go into Utilities and click `Update Lambda Data` after any changes related to adding new things to the Lambda Players (names, profiles, props, etc)  for it to take effect.
