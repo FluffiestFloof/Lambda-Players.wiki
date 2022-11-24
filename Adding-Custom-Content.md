@@ -1,10 +1,5 @@
 $$\textcolor{red}{\text{Remember to Update Lambda Data after any changes!}}$$
 
-> __Note__
-> Test
-
-
-
 ## Profile Pictures
 Custom Profile Pictures can be added by putting .png and .jpg images in this folder
 >DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials\lambdaplayers\custom_profilepictures
