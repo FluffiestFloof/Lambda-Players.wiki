@@ -37,18 +37,5 @@ Addons that add Voice Profiles should have the following file path:
 ***
 
 ## Sprays
-Sprays make a return from Zeta Players with minor changes to how they are loaded.
-<br>.VTFs, .PNGs, and .JPGs are put in this folder: 
-<br>`DRIVE:\Program Files (x86)\Steam\steamapps\common\GarrysMod\sourceengine\materials\lambdaplayers\sprays`.
-
-Remember you have to create the folders as they are not automatically created for you. 
-
-> $\color{#58A6FF}\textsf{\Large\&#x24D8;\kern{0.2cm}\normalsize Note}$ <br>
-> You can add sub-folders in the `sprays` folder for better organization of your sprays.
-
-
-
-***
-
-$\color{orange}\textsf{\Huge\&#9888;\kern{0.2cm}\LARGE Important}$ <br><br>
-You must go into Utilities and click `Update Lambda Data` after any changes related to adding new things to the Lambda Players (names, profiles, props, sprays, etc)  for it to take effect.
+Addons that add sprays should have the following file path: 
+<br>`ADDONNAME/materials/lambdaplayers/sprays/(Any .VTF, .PNG, .JPG image files here)`
