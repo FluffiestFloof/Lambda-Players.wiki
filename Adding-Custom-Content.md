@@ -1,14 +1,7 @@
-$$\color{red} \fcolorbox{white} {red} {- - - - - - -} $$
+$\color{orange}\textsf{\huge\&#9888;\kern{0.2cm}\Large Important}$ <br><br>
+$\color{orange}\textsf{\Large You must Update Lambda Data after any changes for it to take effect!}$
 
-$$\color{red} {\Large\&#x26A0} $$
-
-$$\textcolor{orange}{\text{Remember to Update Lambda Data after any changes!}}$$
-
-$$\color{red} {\Large\&#x26A0} $$
-
-$$\color{red} \fcolorbox{white} {red} {- - - - - - -} $$
-
-
+***
 
 ## Profile Pictures
 Custom Profile Pictures can be added by putting .png and .jpg images in either of these folders;
@@ -175,7 +168,8 @@ For the last button, `Request Server Profiles` will send a request to the Server
 
 ![image](https://user-images.githubusercontent.com/109770359/202869845-f0691422-129c-4a86-b15d-c05bf6ea043a.png)
 
-### Now this is important! You must Update Lambda Data for any changes to take effect!
+> $\color{red}\textsf{\LARGE\&#x26A0;\kern{0.2cm}\normalsize Warning}$ <br>
+> $\color{red}\textsf{\Large You must Update Lambda Data for any changes to take effect!}$ <br>
 
 ![image](https://user-images.githubusercontent.com/109770359/202869883-cb336e9e-64e5-4c0b-8fbb-238adb896af0.png)
 
